@@ -5,7 +5,7 @@
 /**
  * Cinco dados - cinco-dados.php
  *
- * @author Alberto López
+ * @author Víctor Lavín 
  *
  */
 define('NUMDADOS', 5);
